@@ -1,0 +1,2 @@
+Welcome to the Atividade-0.1 wiki!
+Foi utilizado essa plataforma para realizar a primeira atividade da disciplina de Fundamentos de Programação e Projetos Aplicados a Neuroengenharia. Nela, encontra-se, de forma narrativa, fluxograma e pseudocodigo o funcionamento do Lokomat e ZeroG e sua utilização na reabilitação fisoterapeutica. Destacando o que é memória, processamento, entrada e saída, estrutura de decisão e repetição.
